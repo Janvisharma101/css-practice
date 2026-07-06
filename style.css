@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+.flex-container,
+.flex-item-2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.flex-container {
+  padding: 12px;
+  box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.10);
+  position: fixed;
+  width: 100%;
+  background-color: white;
+}
+.building{
+  background-image: url("https://www.w3schools.com/w3images/architect.jpg");
+  height: 100vh;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.building p {                                     /* building p focuses on the the main child only  */
+  font-size: 48px;
+  color: white;
+  letter-spacing: 4px;
+}
+.building span {
+  font-weight: bold;
+  background-color: rgba(0, 0, 0, 0.737);
+  color: white;
+  padding: 8px 16px;
+  margin-right: 8px;
+}

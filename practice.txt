@@ -1,0 +1,92 @@
+#index.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box Model</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+    <div class="box box-1">Box-1</div>
+    <div class="box box-2">Box-2</div>
+    <div class="box box-3">Box-3</div>
+    <div class="box box-4">Box-4</div>
+    <div class="box box-5">Box-5</div>
+    </div>
+</body>
+</html>
+#style.css
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+.box {
+  padding: 10px;
+  text-align: center;
+}
+.box-1 {
+  background-color: lightblue;
+}
+.box-2 {
+  background-color: lightgreen;
+}
+.box-3 {
+  background-color: lightpink;
+}
+.box-4 {
+  background-color: lightyellow;
+}
+.box-5 {
+  background-color: lightcoral;
+}
+.container {
+  display: flex;
+  padding: 10px;
+  gap: 20px;
+  justify-content: space-between;
+  background-color: rgb(165, 42, 138);
+}
+
+
+#2
+index.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box Model</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <p>LOGO</p>
+      <div class="child-container"></div>
+        <p>HOME</p>
+        <p>ABOUT</p>
+        <p>PROJECT</p>
+        <p>CONTACT</p>
+    </div>
+  </body>
+</html>
+style.css
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+.container {
+  display: flex;
+  background-color: rgb(165, 42, 138);
+  color: white;
+  padding: 10px;
+  gap: 10px;
+  justify-content: space-between; 
+}
+.child-container{
+    display: flex;              (means you can display the content in one direction...either horizontal or vertical)
+    gap: 10px;
+}
